@@ -11,6 +11,7 @@ evaluating performance using accuracy, ROC AUC, and confusion matrices
 Setup directions: 
 # clone the repo
 git clone https://github.com/KR-0000/Parkinson-Voice-Detection-Analysis.git
+
 cd Parkinson-Voice-Detection-Analysis
 
 # create virtual environment
